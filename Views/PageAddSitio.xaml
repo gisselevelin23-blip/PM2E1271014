@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PM2E1271014.Views.PageAddSitio"
+             Title="Registrar Nuevo Sitio">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <Image x:Name="imgSitio" HeightRequest="200" WidthRequest="200" BackgroundColor="LightGray" HorizontalOptions="Center" />
+            <Button Text="Tomar Foto" Clicked="btnTomarFoto_Clicked" />
+
+            <Entry x:Name="txtDescripcion" Placeholder="Descripción del sitio" />
+            <Entry x:Name="txtLatitud" Placeholder="Latitud" IsReadOnly="True" />
+            <Entry x:Name="txtLongitud" Placeholder="Longitud" IsReadOnly="True" />
+
+            <Button Text="Obtener Ubicación" Clicked="btnObtenerUbicacion_Clicked" />
+            <Button Text="Guardar Sitio" Clicked="btnGuardar_Clicked" BackgroundColor="Green" TextColor="White" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

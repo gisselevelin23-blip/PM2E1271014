@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="PM2E1271014.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:PM2E1271014.Views"
+    Title="PM2E1271014">
+
+    <TabBar>
+        <Tab Title="Registrar" Icon="dotnet_bot.png">
+            <ShellContent ContentTemplate="{DataTemplate local:PageAddSitio}" />
+        </Tab>
+        <Tab Title="Mis Sitios" Icon="dotnet_bot.png">
+            <ShellContent ContentTemplate="{DataTemplate local:PageListado}" />
+        </Tab>
+    </TabBar>
+
+</Shell>
